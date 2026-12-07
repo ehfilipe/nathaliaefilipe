@@ -1,11 +1,11 @@
 {
-  "title": "Trilha original aprovada pelos noivos",
-  "note": "Composição original deste projeto, sintetizada em código (scripts/soundtrack/score.js). Sem amostras ou gravações de terceiros. Aprovada em 06/12/2026.",
-  "bpm": 100,
+  "title": "Cânone em Ré — Johann Pachelbel (domínio público)",
+  "note": "Arranjo e gravação deste projeto (scripts/soundtrack/render.py): partitura em MIDI tocada pelo FluidSynth com o FluidR3_GM (licença MIT). Sem gravações de terceiros. Escolhida pelos noivos em 07/12/2026.",
+  "bpm": 50,
   "file": "trilha.mp3",
-  "duration": 141.6,
+  "duration": 124.8,
   "impact": 2.4,
-  "loopEntry": 7.2,
-  "period": 19.2,
-  "rewindTo": 26.4
+  "loopEntry": 48.0,
+  "period": 76.8,
+  "rewindTo": 48.0
 }
