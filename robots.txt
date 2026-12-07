@@ -1,0 +1,12 @@
+User-Agent: WhatsApp
+User-Agent: facebookexternalhit
+User-Agent: Facebot
+User-Agent: TelegramBot
+User-Agent: Twitterbot
+User-Agent: Slackbot-LinkExpanding
+User-Agent: Discordbot
+Allow: /
+
+User-Agent: *
+Disallow: /
+
